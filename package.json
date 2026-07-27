@@ -1,0 +1,9 @@
+{
+  "name": "fusio",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
